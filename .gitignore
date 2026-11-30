@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+env1/
+env/
+venv/
+.env
+db.sqlite3
+db.sqlite3-*
+.coverage
+/static/
+/media/
